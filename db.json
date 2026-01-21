@@ -1,0 +1,20 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Mobile",
+      "price": 20000,
+      "stock": 13
+    }
+  ],----
+  "orders": [
+    {
+      "id": 1769004931105,
+      "productId": 1,
+      "quantity": 2,
+      "totalAmount": 40000,
+      "status": "placed",
+      "createdAt": "2026-01-21"
+    }
+  ]
+}
